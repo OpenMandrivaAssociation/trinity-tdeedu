@@ -25,8 +25,8 @@ Name:			trinity-%{tde_pkg}
 Summary:		Educational/Edutainment applications
 Group:			System/GUI/Other
 Version:		14.1.6
-Release:		3
-URL:			http://www.trinitydesktop.org/
+Release:		4
+URL:			https://www.trinitydesktop.org/
 
 License:	GPLv2+
 
